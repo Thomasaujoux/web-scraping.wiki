@@ -26,9 +26,11 @@ The first thing to do is find out about the Scrapy python library, on which most
 ## How to change the .env file?
 
 PAGE = Will probably stay the same for all food stores
+
 PRODUCTS = It is a particular pattern you can find in the URL of a food product
 
 ALLOWEDDOMAINS = It is the domain of the site you want to scrape
+
 STARTURLS = BASEURL = The URL where you want to start the scraping
 
 RAYONS = It is a pattern you can find on all the categories you want to scrape
