@@ -23,7 +23,7 @@ The aim of this repository is to design a Web Crawling and Web Scraping algorith
 
 The first thing to do is find out about the Scrapy python library, on which most of the project is based. You should familiarise yourself with small projects and read the documentation carefully.
 
-##How to change the .env file?
+## How to change the .env file?
 
 PAGE = Will probably stay the same for all food stores
 PRODUCTS = It is a particular pattern you can find in the URL of a food product
