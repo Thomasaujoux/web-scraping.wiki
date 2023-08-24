@@ -23,6 +23,19 @@ The aim of this repository is to design a Web Crawling and Web Scraping algorith
 
 The first thing to do is find out about the Scrapy python library, on which most of the project is based. You should familiarise yourself with small projects and read the documentation carefully.
 
+##How to change the .env file?
+
+PAGE = Will probably stay the same for all food stores
+PRODUCTS = It is a particular pattern you can find in the URL of a food product
+
+ALLOWEDDOMAINS = It is the domain of the site you want to scrape
+STARTURLS = BASEURL = The URL where you want to start the scraping
+
+RAYONS = It is a pattern you can find on all the categories you want to scrape
+
+TAGS = It is the most complicated part to change of this file, you must find the tags of all the URLs of the website (URL for food product and URL for food page categories). You can take the biggest tag you can find because the rest of the algorithm will sort himself the different types of URLs.
+
+
 ## How to use this project locally?
 
 1. Download this repository
